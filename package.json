@@ -13,5 +13,9 @@
   },
   "workspaces": [
     "apps/*"
-  ]
+  ],
+  "dependencies": {
+    "papaparse": "^5.5.3",
+    "pocketbase": "^0.26.8"
+  }
 }
